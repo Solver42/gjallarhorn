@@ -1,3 +1,26 @@
+## 38
+
+### Added
+
+- `using` fields in autocomplete, hover and go to definition
+- Chains through indexing and calls: items[i].name, find(a.b).c
+- Go to definition for struct fields and enum members
+- Package variables (os.args) and procedure parameters with defaults
+- Types for loop variables over parameters, fields and ranges
+
+### Fixed
+
+- Memory leak on re-index, use-after-free, hang on incomplete unions
+- Imports resolved relative to the declaring file
+- #force_inline procedures, when blocks, nested block comments, exponent literals
+- Proc-typed fields, nested structs, callback parameters
+- Daemon serves several clients and exits when idle
+
+### Changed
+
+- Daemon finds the enclosing procedure; Vim only sends the cursor line
+- Removed set hidden
+
 ## 37
 
 ### Added
